@@ -3,8 +3,8 @@ from smbus2 import SMBus
 I2C_ADDRESS = 0x4B
 COMMAND_CHANNEL_0 = 0x84  
 
-DRY_VALUE = 255
-WET_VALUE = 0
+DRY_VALUE = 225
+WET_VALUE = 90
 
 
 def read_moisture():

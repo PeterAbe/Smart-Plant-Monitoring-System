@@ -38,27 +38,6 @@
                 <p class="stat-description">Current soil moisture</p>
             </div>
 
-            <div class="stat-card">
-                <div class="card-heading">
-                    <span class="stat-icon">🌡️</span>
-                    <span class="stat-label">Temperature</span>
-                </div>
-                <h2 id="temperature-value">
-                    {{ plant_data.temperature if plant_data.temperature is not none else '--' }}{% if plant_data.temperature is not none %}°C{% endif %}
-                </h2>
-                <p class="stat-description">Environmental temperature</p>
-            </div>
-
-            <div class="stat-card">
-                <div class="card-heading">
-                    <span class="stat-icon">🌊</span>
-                    <span class="stat-label">Humidity</span>
-                </div>
-                <h2 id="humidity-value">
-                    {{ plant_data.humidity if plant_data.humidity is not none else '--' }}{% if plant_data.humidity is not none %}%{% endif %}
-                </h2>
-                <p class="stat-description">Environmental humidity</p>
-            </div>
 
         </section>
 
